@@ -1,0 +1,19 @@
+{
+  "name": "bbb-ide",
+  "productName": "Block By Block IDE",
+  "version": "0.1.0",
+  "description": "Block By Block IDE - an Electron based IDE",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win --publish never",
+    "dist:linux": "electron-builder --linux --publish never"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "author": "B.B.B IDE Team <bbb-ide@users.noreply.github.com>",
+  "homepage": "https://github.com/omergo445-lgtm/bbb-ide",
+  "license": "MIT"
+}

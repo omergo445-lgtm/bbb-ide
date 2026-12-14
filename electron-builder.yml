@@ -1,0 +1,35 @@
+appId: io.github.omergo445-lgtm.BlockByBlockIDE
+productName: Block By Block IDE
+directories:
+  output: dist
+files:
+  - src/**/*
+  - package.json
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+
+nsis:
+  oneClick: false
+  artifactName: BBB-IDE-Setup-${version}.${ext}
+
+portable:
+  artifactName: BBB-IDE-Portable-${version}.${ext}
+
+linux:
+  target:
+    - target: flatpak
+      arch:
+        - x64
+    - target: AppImage
+      arch:
+        - x64
+  category: Development
+  maintainer: B.B.B IDE Team <bbb-ide@users.noreply.github.com>
+  artifactName: BBB-IDE-${version}-linux-${arch}.${ext}
